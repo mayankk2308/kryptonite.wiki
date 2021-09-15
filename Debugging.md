@@ -12,6 +12,11 @@ If you have issues with **OpenCore** and **Kryptonite**, please follow the descr
 ## Manual Configuration
 To re-configure your existing OpenCore setup to emit logs, please see OpenCore's guide to replace all release components with debug versions as follows: https://dortania.github.io/OpenCore-Install-Guide/troubleshooting/debug.html
 
+Make sure that you also have the following boot arguments configured in OpenCore along with the others already present:
+```shell
+-liludbgall liludump=60
+```
+
 ## Finding Logs
 There will be 2 sets of logs to deal with once you are using debug components.
 
