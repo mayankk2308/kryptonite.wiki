@@ -1,1 +1,6 @@
-Welcome to the kryptonite wiki!
+![Header](https://github.com/mayankk2308/kryptonite/blob/main/Resources/Header.png)
+
+Kryptonite enables external GPUs on Macs using Thunderbolt 1 and 2 without compromising on Mac security features such as **System Integrity Protection**, **FileVault**, and **Authenticated-Root**. Unlike [PurgeWrangler](https://github.com/mayankk2308/purge-wrangler), which requires these security features disabled and modifies kernel extensions on the root volume, **Kryptonite** injects patches via EFI and performs them in memory, when the offending kernel extensions load. This project supercedes the PurgeWrangler system.
+
+## About Kryptonite
+Kryptonite is just a **kernel extension** that leverages [Lilu](https://github.com/acidanthera/Lilu) for kext and process patching libraries. Both these kexts are then injected via [OpenCore](https://github.com/acidanthera/OpenCorePkg) bootloader to successfully apply patches in memory on modern macOS versions (**11.x** or newer). So technically, it is possible to use **Kryptonite** without OpenCore on **macOS 10.15.7** or older, down to **10.13.4**.
