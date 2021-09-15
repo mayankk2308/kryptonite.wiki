@@ -2,5 +2,29 @@
 
 Kryptonite enables external GPUs on Macs using Thunderbolt 1 and 2 without compromising on Mac security features such as **System Integrity Protection**, **FileVault**, and **Authenticated-Root**. Unlike [PurgeWrangler](https://github.com/mayankk2308/purge-wrangler), which requires these security features disabled and modifies kernel extensions on the root volume, **Kryptonite** injects patches via EFI and performs them in memory, when the offending kernel extensions load. This project supercedes the PurgeWrangler system.
 
-## About Kryptonite
-Kryptonite is just a **kernel extension** that leverages [Lilu](https://github.com/acidanthera/Lilu) for kext and process patching libraries. Both these kexts are then injected via [OpenCore](https://github.com/acidanthera/OpenCorePkg) bootloader to successfully apply patches in memory on modern macOS versions (**11.x** or newer). So technically, it is possible to use **Kryptonite** without OpenCore on **macOS 10.15.7** or older, down to **10.13.4**.
+## Basics
+Kryptonite is just a **kernel extension** that leverages [Lilu](https://github.com/acidanthera/Lilu) for kext and process patching libraries. Both these kexts are then injected via [OpenCore](https://github.com/acidanthera/OpenCorePkg) bootloader to successfully apply patches in memory on modern macOS versions (**11.x** or newer). Technically, it is possible to use **Kryptonite** without OpenCore on **macOS 10.15.7** or older, down to **10.13.4**.
+
+## Getting Started
+An index of contents is available on the right side of this page. Please check out the guides and documents provided there to begin. Before moving on, I recommend to keep the following in mind:
+1. Read **everything carefully**.
+2. If you don't understand something, ask on [egpu.io](https://egpu.io).
+3. If you are purchasing an eGPU, read up on the compatibility requirements first.
+
+## License
+This project is licensed under [GPL-3.0](https://github.com/mayankk2308/kryptonite/blob/main/LICENSE.md), while its underlying dependencies such as [OpenCore](https://github.com/acidanthera/OpenCorePkg) and [Lilu](https://github.com/acidanthera/Lilu) are licensed under BSD-3-Clause license.
+
+## Credits
+
+### Software and Frameworks
+- [Apple](https://www.apple.com) for macOS.
+- [acidanthera](https://github.com/acidanthera/) and it's contributors for [OpenCore](https://github.com/acidanthera/OpenCorePkg).
+- [acidanthera](https://github.com/acidanthera/) and it's contributors for [Lilu](https://github.com/acidanthera/Lilu).
+
+### Patchwork
+- [@mayankk2308/@mac_editor](https://egpu.io/forums/profile/mac_editor/) for:
+  - Thunderbolt patches for native eGFX support on **macOS 10.13.4-10.15.1**.
+  - Updated Thunderbolt patches for native eGFX support on **macOS 10.15.1+**.
+  - Bypass for Thunderbolt driver compatibility (**IOPCITunnelCompatible**) checks on **macOS 10.13.4+**.
+- [@goalque](https://egpu.io/forums/profile/goalque/) for support for NVIDIA eGFX on **macOS 10.13.4+**.
+- [@rgov](https://github.com/rgov) for Ti82 Thunderbolt patches - adapted for [Lilu](https://github.com/acidanthera/Lilu) by [@mac_editor](https://egpu.io/forums/profile/mac_editor/).
