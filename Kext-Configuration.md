@@ -1,4 +1,6 @@
-You can control **Kryptonite**'s behavior using NVRAM boot-args specified either via OpenCore **config.plist** located in the `EFI/OC` folder on your bootloader disk or manually. The kernel extension supports the following boot arguments:
+You can control **Kryptonite**'s behavior using NVRAM boot-args specified either via OpenCore **config.plist** located in the `EFI/OC` folder on your bootloader disk or manually.
+
+## Supported Flags
 
 | Boot Arg | Description |
 | :----------------: | :------------ |
