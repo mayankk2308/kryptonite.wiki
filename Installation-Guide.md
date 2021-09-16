@@ -30,6 +30,8 @@ If you already have an OpenCore installation, back up your `config.plist` file. 
 1. Depending on your system, you will be asked if you want to disable your internal GPU to enable display output on your eGPU - choose accordingly.
 1. Review you configuration and press **[Y]es** to proceed with the setup.
 
+If you do not want to use the installer, please read [Kext Configuration](https://github.com/mayankk2308/kryptonite/wiki/Kext-Configuration) to understand how to configure Kryptonite. Please refer to **OpenCore** documentation on how to edit `config.plist`, inject kexts, and any other things you need to achieve your ideal configuration.
+
 ## Step 6: Prepare System For Boot
 1. After the setup process completes, restart your Mac while holding `OPTION` key.
 1. Use arrow keys to select `Kryptonite` boot disk.
