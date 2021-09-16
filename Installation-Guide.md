@@ -27,6 +27,7 @@ If you already have an OpenCore installation, back up your `config.plist` file. 
 1. You will be asked if you are already using OpenCore or not. Choose **[Y]es** if you do, **[N]o** if not.
 1. You will be asked if you want to use **DEBUG** resources - choose **[N]o** unless you want to generate logs or are facing issues.
 1. You will be asked if you are using an NVIDIA GPU - choose **[Y]es** if you are using a [compatible NVIDIA GPU](https://github.com/mayankk2308/kryptonite/wiki/Compatibility), otherwise **[N]o**.
+1. Depending on your system, you will be asked if you want to disable your internal GPU to enable display output on your eGPU - choose accordingly.
 1. Review you configuration and press **[Y]es** to proceed with the setup.
 
 ## Step 6: Prepare System For Boot
@@ -40,5 +41,6 @@ Review [Compatibility](https://github.com/mayankk2308/kryptonite/wiki/Compatibil
 ```shell
 bash <(curl -s https://raw.githubusercontent.com/Benjamin-Dobell/nvidia-update/master/nvidia-update.sh)
 ```
+Then reboot your system.
 
 To make further enhancements to your setup, please look at the [Post-Install](https://github.com/mayankk2308/kryptonite/wiki/Post-Install) section. This includes information about disabling internal GPUs, skipping the boot picker on every boot to directly boot into macOS, additional configuration for Bootcamp users to combat `error 12`, and more.
