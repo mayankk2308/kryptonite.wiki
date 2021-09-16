@@ -36,7 +36,7 @@ If you already have an OpenCore installation, back up your `config.plist` file. 
 1. You can boot into any of your macOS installations via the OpenCore boot picker.
 
 ## Step 7: Post-Install
-For [some NVIDIA GPUs](https://github.com/mayankk2308/kryptonite/wiki/Compatibility), you will require NVIDIA Web Drivers. Install them via **Terminal** as follows:
+Review [Compatibility](https://github.com/mayankk2308/kryptonite/wiki/Compatibility). For some NVIDIA GPUs, you will require NVIDIA Web Drivers. If your GPU needs it, please install them via **Terminal** as follows:
 ```shell
 bash <(curl -s https://raw.githubusercontent.com/Benjamin-Dobell/nvidia-update/master/nvidia-update.sh)
 ```
