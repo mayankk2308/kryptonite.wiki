@@ -44,3 +44,5 @@ bash <(curl -s https://raw.githubusercontent.com/Benjamin-Dobell/nvidia-update/m
 Then reboot your system.
 
 To make further enhancements to your setup, please look at the [Post-Install](https://github.com/mayankk2308/kryptonite/wiki/Post-Install) section. This includes information about disabling internal GPUs, skipping the boot picker on every boot to directly boot into macOS, additional configuration for Bootcamp users to combat `error 12`, and more.
+
+If you need to uninstall, please follow the [Uninstallation](https://github.com/mayankk2308/kryptonite/wiki/Uninstallation) steps.
