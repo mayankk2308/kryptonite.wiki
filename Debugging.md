@@ -1,4 +1,4 @@
-If you have issues with **OpenCore** and **Kryptonite**, please follow the described procedures below to generate logs. If you previously used the Kryptonite installer, I recommend using that again. If you have a custom OpenCore configuration (such as OCLP), you would not have used the installer. I recommend following manual configuration in this case.
+If you have issues with **OpenCore** and **Kryptonite**, please follow the described procedures below to generate logs. If you previously used the Kryptonite installer, I recommend using that again. If you have a custom OpenCore configuration (such as OCLP), I recommend following manual configuration.
 
 ## Via Kryptonite Installer
 1. Run the installer as you previously did:
