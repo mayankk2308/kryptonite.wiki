@@ -1,4 +1,4 @@
-You can further configure your setup according to your needs. This page includes some common configurations users may want to change. For manual changes to configurations, you will need to edit `EFI/OC/config.plist` file. This location should be on your OpenCore/Kryptonite volume.
+You can further configure your setup according to your needs. This page includes some common configurations users may want to change. For manual changes to configurations, you will need to edit `EFI/OC/config.plist` file. This location should be on your OpenCore/Kryptonite volume. I recommend using [ProperTree](https://github.com/corpnewt/ProperTree) to edit `config.plist`.
 
 ## Skip OpenCore Boot Picker
 By default, when booting via **OpenCore**, you will get a boot picker that has a configured timeout. If you want to skip the boot picker, follow these steps:
