@@ -11,6 +11,8 @@ An index of contents is available on the right side of this page. Please check o
 2. If you don't understand something, ask on [egpu.io](https://egpu.io).
 3. If you are purchasing an eGPU, read up on the compatibility requirements first.
 
+Start with the [Installation Guide](https://github.com/mayankk2308/kryptonite/wiki/Installation-Guide). It will take you through all the necessary steps you need to get your setup working.
+
 ## License
 This project is licensed under [GPL-3.0](https://github.com/mayankk2308/kryptonite/blob/main/LICENSE.md), while its underlying dependencies such as [OpenCore](https://github.com/acidanthera/OpenCorePkg) and [Lilu](https://github.com/acidanthera/Lilu) are licensed under BSD-3-Clause license.
 
