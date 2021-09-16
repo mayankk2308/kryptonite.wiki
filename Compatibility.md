@@ -14,10 +14,10 @@ Workarounds like [Big Sur Micropatcher](https://github.com/barrykn/big-sur-micro
 ## Supported GPUs
 It is **highly recommended** to use certified compatible eGPUs with macOS. You can find the supported models at: https://support.apple.com/en-us/HT208544
 
-### AMD Users
+### AMD GPUs
 At this point, Apple officially only supports **AMD GPUs**. Please follow the support link above for a list of models. Kryptonite also includes support for older AMD GPUs but not all are guaranteed to work. An example that works is the **Radeon R9 Fury**. Typically any GPU that works natively when installed in a Mac Pro's PCIe slot should work as an eGPU, but this is not guaranteed.
 
-### NVIDIA Users
+### NVIDIA GPUs
 There are various edge cases. Please read carefully.
 
 #### Kepler (GTX 7xx) GPUs
