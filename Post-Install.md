@@ -9,7 +9,7 @@ By default, when booting via **OpenCore**, you will get a boot picker that has a
 
 Note that you can freely change your boot volume via macOS or Bootcamp. It will still boot via **OpenCore**.
 
-## Disable NVIDIA Discrete GPU
+## Disable NVIDIA Discrete GPU (Requires iGPU)
 If you are using an AMD eGPU with a Mac that has a discrete NVIDIA GPU, display outputs may not work on the eGPU. To fix this, you can disable the discrete GPU. This is only applicable for macs with dual GPUs, such as MacBook Pros:
 1. Configure the bootloader to power off the NVIDIA GPU. Follow instructions [here](https://dortania.github.io/OpenCore-Install-Guide/extras/spoof.html). Use the **DeviceProperties** approach on that page.
 1. Switch mux to iGPU:
