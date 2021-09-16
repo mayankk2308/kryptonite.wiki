@@ -1,8 +1,9 @@
 Please read this section **very carefully**.
 
 ## Supported Macs
-- Macs with Thunderbolt ports
-- Can run **macOS High Sierra** (10.13.4) or newer **without any hacks**
+All Intel Macs that meet the following criteria are supported:
+- Macs with Thunderbolt ports.
+- Can run **macOS High Sierra** (10.13.4) or newer **without any hacks**.
 
 If you use workarounds such as [OpenCore Legacy Patcher](https://dortania.github.io/OpenCore-Legacy-Patcher/) (OCLP), eGPU support is not guaranteed as some of their workarounds can conflict with eGPU support. Some notable examples:
 - Successful Case: https://egpu.io/forums/postid/96107/
