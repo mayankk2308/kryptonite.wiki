@@ -22,12 +22,24 @@ If you are using an AMD eGPU with a Mac that has a discrete NVIDIA GPU, display 
   sudo nvram FA4CE28D-B62F-4C99-9CC3-6815686E30F9:gpu-power-prefs=%00%00%00%00
   ```
 
-## SSDT Override for Bootcamp
-Instructions coming soon.
+## Enable iGPU in Bootcamp
+Edit `config.plist` and set `Booter -> Quirks -> SignalAppleOS` to `true`.
+
+Rebooting should now enable iGPU in Bootcamp.
+
+## SSDT Override for Bootcamp (Suggested in [#10](https://github.com/mayankk2308/kryptonite/issues/10))
+1. Download modified and compiled SSDT from [here](https://github.com/dortania/OpenCore-Legacy-Patcher/raw/d1f545e356ab011593ed62a683a7b610e222bceb/payloads/ACPI/SSDT-PCI.aml).
+1. Copy this `.aml` file into `EFI/OC/ACPI` directory.
+1. Edit `config.plist` to add your `.aml` file to `ACPI > Add`. See [ACPI section here](https://dortania.github.io/OpenCore-Install-Guide/config.plist/penryn.html) for an example of how it should look.
+1. In `config.plist` add the `BUF0 to BUF1` patch. It should look like [this]().
+
+Your SSDT override is ready.
 
 ## DSDT Override for Bootcamp
-This can be helpful in eliminating `error 12` in Windows when allocating resources for eGPUs. SSDT overrides are a better and safer mechanism however, but the end result should be same irrespective.
+This can be helpful in eliminating `error 12` in Windows when allocating resources for eGPUs. SSDT overrides are a better and safer mechanism however, but the end result should be same.
 
 1. Create and compile your modified DSDT file (`.aml` file extension) using [this tutorial](https://egpu.io/forums/pc-setup/fix-dsdt-override-to-correct-error-12/#post-716). There may be a pre-compiled modified DSDT for your Mac which could be used as well.
 1. Place your compiled DSDT `.aml` file in `EFI/OC/ACPI` directory.
-1. Edit `config.plist` to add your `.aml` file so that it is loaded appropriately. See [ACPI section here](https://dortania.github.io/OpenCore-Install-Guide/config.plist/penryn.html) for an example of how it should look.
+1. Edit `config.plist` to add your `.aml` file to `ACPI > Add`. See [ACPI section here](https://dortania.github.io/OpenCore-Install-Guide/config.plist/penryn.html) for an example of how it should look.
+
+Your DSDT override is ready.
