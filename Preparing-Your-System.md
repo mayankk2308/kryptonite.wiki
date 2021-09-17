@@ -16,7 +16,7 @@ The system needs to be cleaned up before using Kryptonite.
 Resetting NVRAM will enable **System Integrity Protection**. You are now ready to install Kryptonite.
 
 ## Existing OpenCore Users
-If you already use OpenCore, your setup process only requires you to inject the **Kryptonite** kernel extension. Please keep in mind that if you use [OCLP](https://dortania.github.io/OpenCore-Legacy-Patcher/), it is possible for patches to conflict with eGPU support. Please see [Compatibility](https://github.com/mayankk2308/kryptonite/wiki/Compatibility) for more information.
+If you already use OpenCore, your setup process only requires you to inject the **Lilu** and **Kryptonite** kernel extension. Please keep in mind that if you use [OCLP](https://dortania.github.io/OpenCore-Legacy-Patcher/), it is possible for patches to conflict with eGPU support. Please see [Compatibility](https://github.com/mayankk2308/kryptonite/wiki/Compatibility) for more information.
 
 ## Existing Kryptonite Users
 Follow the installation steps as in the [Installation Guide](https://github.com/mayankk2308/kryptonite/wiki/Installation-Guide). Make note of what to do for upgrades in **Step 5**. Otherwise, you can always manually update your OpenCore and Lilu versions.
