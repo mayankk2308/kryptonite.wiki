@@ -21,3 +21,11 @@ If you are using an AMD eGPU with a Mac that has a discrete NVIDIA GPU, display 
   ```shell
   sudo nvram FA4CE28D-B62F-4C99-9CC3-6815686E30F9:gpu-power-prefs=%00%00%00%00
   ```
+
+## SSDT Override for Bootcamp
+Instructions coming soon.
+
+## DSDT Override for Bootcamp
+1. Create and compile your modified DSDT file (`.aml` file extension) using [this tutorial](https://egpu.io/forums/pc-setup/fix-dsdt-override-to-correct-error-12/#post-716). There may be a pre-compiled modified DSDT for your Mac which could be used as well.
+1. Place your compiled DSDT `.aml` file in `EFI/OC/ACPI` directory.
+1. Edit `config.plist` to add your `.aml` file so that it is loaded appropriately. See [ACPI section here](https://dortania.github.io/OpenCore-Install-Guide/config.plist/penryn.html) for an example of how it should look.
