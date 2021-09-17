@@ -1,5 +1,8 @@
 The installation process for **Kryptonite** will differ based on your system configuration. The section is therefore categorized according to user scenarios.
 
+## Already Have Kryptonite
+Follow the installation steps as in the [Installation Guide](https://github.com/mayankk2308/kryptonite/wiki/Installation-Guide). Make note of what to do for upgrades in **Step 5**. Otherwise, you can always manually update your OpenCore and Lilu versions.
+
 ## New Users
 You are a new user if:
 - You have not used `purge-wrangler` on your system.
