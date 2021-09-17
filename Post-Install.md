@@ -26,6 +26,8 @@ If you are using an AMD eGPU with a Mac that has a discrete NVIDIA GPU, display 
 Instructions coming soon.
 
 ## DSDT Override for Bootcamp
+This can be helpful in eliminating `error 12` in Windows when allocating resources for eGPUs. SSDT overrides are a better and safer mechanism however, but the end result should be same irrespective.
+
 1. Create and compile your modified DSDT file (`.aml` file extension) using [this tutorial](https://egpu.io/forums/pc-setup/fix-dsdt-override-to-correct-error-12/#post-716). There may be a pre-compiled modified DSDT for your Mac which could be used as well.
 1. Place your compiled DSDT `.aml` file in `EFI/OC/ACPI` directory.
 1. Edit `config.plist` to add your `.aml` file so that it is loaded appropriately. See [ACPI section here](https://dortania.github.io/OpenCore-Install-Guide/config.plist/penryn.html) for an example of how it should look.
