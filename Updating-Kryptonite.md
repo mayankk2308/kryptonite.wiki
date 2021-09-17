@@ -1,0 +1,1 @@
+If you already use Kryptonite and want to update it's components, follow the installation steps as in the [Installation Guide](https://github.com/mayankk2308/kryptonite/wiki/Installation-Guide). Make note of what to do for upgrades in **Step 5**. Otherwise, you can always manually update your OpenCore and Lilu versions.
