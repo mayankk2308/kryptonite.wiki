@@ -30,7 +30,7 @@ Rebooting should now enable iGPU in Bootcamp.
 ## SSDT Override for Bootcamp (Suggested in [#10](https://github.com/mayankk2308/kryptonite/issues/10))
 1. Download compiled SSDT from [here](https://github.com/dortania/OpenCore-Legacy-Patcher/raw/d1f545e356ab011593ed62a683a7b610e222bceb/payloads/ACPI/SSDT-PCI.aml).
 1. Copy this `.aml` file into `EFI/OC/ACPI` directory.
-1. Edit `config.plist` to add the `.aml` file to `ACPI > Add`. See [ACPI section here](https://dortania.github.io/OpenCore-Install-Guide/config.plist/penryn.html) for an example of how it should look.
+1. Edit `config.plist` to add the `.aml` file to `ACPI > Add`. See [ACPI section here](https://dortania.github.io/OpenCore-Install-Guide/config.plist/penryn.html) for an example of how it should look. Make sure the file name matches what you have in the previous step.
 1. In `config.plist` add the `BUF0 to BUF1` patch to `ACPI > Patch`. It should look like [this](https://egpu.io/wp-content/uploads/2021/09/SSDT-BUF0-Patch.png).
 
 Your SSDT override is ready.
@@ -40,6 +40,6 @@ This can be helpful in eliminating `error 12` in Windows when allocating resourc
 
 1. Create and compile your modified DSDT file (`.aml` file extension) using [this tutorial](https://egpu.io/forums/pc-setup/fix-dsdt-override-to-correct-error-12/#post-716). There may be a pre-compiled modified DSDT for your Mac which could be used as well.
 1. Place your compiled DSDT `.aml` file in `EFI/OC/ACPI` directory.
-1. Edit `config.plist` to add your `.aml` file to `ACPI > Add`. See [ACPI section here](https://dortania.github.io/OpenCore-Install-Guide/config.plist/penryn.html) for an example of how it should look.
+1. Edit `config.plist` to add your `.aml` file to `ACPI > Add`. See [ACPI section here](https://dortania.github.io/OpenCore-Install-Guide/config.plist/penryn.html) for an example of how it should look. Make sure the file name matches what you have in the previous step.
 
 Your DSDT override is ready.
