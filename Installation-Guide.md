@@ -25,6 +25,12 @@ If you already have an OpenCore installation, back up your `config.plist` file. 
    cd ~; curl -qLs https://github.com/mayankk2308/kryptonite/raw/main/Installer/Installer.zip -o Installer.zip; ditto -x -k Installer.zip .; cd Installer; chmod +x installer.sh; ./installer.sh; cd ../; rm -rf Installer*
    ```
 1. You will be asked if you are already using OpenCore or not. Choose **[Y]es** if you do, **[N]o** if not.
+   - If you chose **[Y]es**, you will be asked to provide your OpenCore volume path.
+   - If you chose **[N]o**, you will be asked to select a disk to format. Choose the one you created in Step 4.
+   
+   If you want to upgrade Kryptonite:
+   - Choose **[Y]es** to upgrade only the Kryptonite kext (such as when using custom configuration/OCLP) to not overwrite your other configurations.
+   - Choose **[N]o** to upgrade all components - you disk will be reformatted and any custom configuration will be lost.
 1. You will be asked if you want to use **DEBUG** resources - choose **[N]o** unless you want to generate logs or are facing issues.
 1. You will be asked if you are using an NVIDIA GPU - choose **[Y]es** if you are using a [compatible NVIDIA GPU](https://github.com/mayankk2308/kryptonite/wiki/Compatibility), otherwise **[N]o**.
 1. Depending on your system, you will be asked if you want to disable your internal GPU to enable display output on your eGPU - choose accordingly.
