@@ -10,8 +10,9 @@ Kryptonite is just a **kernel extension** that leverages [Lilu](https://github.c
 ## Getting Started
 An index of contents is available on the right side of this page. Please check out the guides and documents provided there to begin. Before moving on, I recommend to keep the following in mind:
 1. Read **everything carefully**.
-2. If you don't understand something, ask on [egpu.io](https://egpu.io).
-3. If you are purchasing an eGPU, read up on the compatibility requirements first.
+1. If you have questions, see [FAQ](https://github.com/mayankk2308/kryptonite/wiki/FAQ) first.
+1. If you don't understand something, ask on [egpu.io](https://egpu.io).
+1. If you are purchasing an eGPU, read up on the compatibility requirements first.
 
 Start with the [Installation Guide](https://github.com/mayankk2308/kryptonite/wiki/Installation-Guide). It will take you through all the necessary steps you need to get your setup working.
 
