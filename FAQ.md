@@ -9,7 +9,7 @@ No. Kryptonite is designed to work with OpenCore and it is **highly recommended*
 Yes. macOS updates should work seamlessly unless Apple breaks something.
 
 ## Mac stuck when trying to update macOS
-In rare cases, you may find your Mac stuck on a black screen or FileVault login screen (if applicable) when attempting to perform a software update. To fix this, power down your Mac, hold `OPTION` key, and manually select the *macOS Installer* disk. If you don't see this disk, then select your boot volume.
+In rare cases, you may find your Mac stuck on a black screen or FileVault login screen (if applicable) when attempting to perform a software update. To fix this, power down your Mac, hold `OPTION` key, and manually select the *macOS Installer* disk. If you don't see this disk, then select your boot volume. You may also need to re-setup your OpenCore disk. Follow the installation instructions again if so.
 
 ## Unable to see OpenCore or Apple boot picker on eGPU-connected display
 **Display output over external GPUs is currently not supported**. This is also true for Thunderbolt 3 Macs that natively support eGPUs, such as 2018 Mac mini. Apple recommends connecting a display directly to the device in fine print in their [support document](https://support.apple.com/en-us/HT208544).
