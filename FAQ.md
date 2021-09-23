@@ -6,7 +6,7 @@ If your concern is not addressed here, reach out on [egpu.io](https://egpu.io).
 No. Kryptonite is designed to work with OpenCore and it is **highly recommended** that you use OpenCore-based solutions (such as [OCLP](https://github.com/dortania/OpenCore-Legacy-Patcher)) if required.
 
 ## Unable to see OpenCore or Apple boot picker on eGPU-connected display
-**Display output over external GPUs is currently not supported**. This is also true for Thunderbolt 3 Macs that natively support eGPUs. For example, 2018 Mac mini. Apple recommends connecting a display directly to the device in fine print in their [support document](https://support.apple.com/en-us/HT208544).
+**Display output over external GPUs is currently not supported**. This is also true for Thunderbolt 3 Macs that natively support eGPUs, such as 2018 Mac mini. Apple recommends connecting a display directly to the device in fine print in their [support document](https://support.apple.com/en-us/HT208544).
 
 ## Unable to see login screen on eGPU-connected display
 This happens if you are using [FileVault](https://support.apple.com/en-us/HT204837). This is the same problem as above. Like the boot picker, the FileVault login screen is rendered by EFI, and thus cannot be seen on eGPU-connected display. You need to connect a display directly to your Mac. Thunderbolt 3 Macs are also subject to this issue.
