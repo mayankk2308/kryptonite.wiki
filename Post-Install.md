@@ -13,15 +13,15 @@ Note that you can freely change your boot volume via macOS or Bootcamp. It will 
 If you are using an AMD eGPU with a Mac that has a discrete NVIDIA GPU, display outputs may not work on the eGPU. To fix this, you can disable the discrete GPU. This is only applicable for macs with dual GPUs, such as MacBook Pros:
 1. Configure the bootloader to power off the NVIDIA GPU. Follow instructions [here](https://dortania.github.io/OpenCore-Install-Guide/extras/spoof.html). Use the **DeviceProperties** approach on that page.
 1. Switch mux to iGPU:
-  ```shell
-  sudo nvram FA4CE28D-B62F-4C99-9CC3-6815686E30F9:gpu-power-prefs=%01%00%00%00
-  ```
-  Sometimes this may not work. A good indicator that it worked is that when you boot, the boot chime is heard but there is a small delay before the display backlight comes on. If it does not work, there is no other option but to retry.
+   ```shell
+   sudo nvram FA4CE28D-B62F-4C99-9CC3-6815686E30F9:gpu-power-prefs=%01%00%00%00
+   ```
+   Sometimes this may not work. A good indicator that it worked is that when you boot, the boot chime is heard but there is a small delay before the display backlight comes on. If it does not work, there is no other option but to retry.
 
-  You can switch mux back to normal as follows:
-  ```shell
-  sudo nvram FA4CE28D-B62F-4C99-9CC3-6815686E30F9:gpu-power-prefs=%00%00%00%00
-  ```
+   You can switch mux back to normal as follows:
+   ```shell
+   sudo nvram FA4CE28D-B62F-4C99-9CC3-6815686E30F9:gpu-power-prefs=%00%00%00%00
+   ```
 2. Disable system sleep (display sleep with still work):
    ```shell
    # Save your current settings
@@ -33,7 +33,7 @@ If you are using an AMD eGPU with a Mac that has a discrete NVIDIA GPU, display 
    
    To restore settings:
    ```shell
-      sudo pmset -a sleep 1 && sudo pmset -a hibernatemode <value in saved config> && sudo pmset -a disablesleep 0 && sudo pmset -a standby 1
+   sudo pmset -a sleep 1 && sudo pmset -a hibernatemode <value in saved config> && sudo pmset -a disablesleep 0 && sudo pmset -a standby 1
    
    # Double-check everything matches pmset_config.txt you saved above
    ```
