@@ -22,7 +22,8 @@ If you are using an AMD eGPU with a Mac that has a discrete NVIDIA GPU, display 
    ```shell
    sudo nvram FA4CE28D-B62F-4C99-9CC3-6815686E30F9:gpu-power-prefs=%00%00%00%00
    ```
-2. Disable system sleep (display sleep with still work):
+1. Reboot system after setting your mux in the step above.
+1. Disable system sleep (display sleep with still work):
    ```shell
    # Save your current settings
    pmset -g > pmset_config.txt
