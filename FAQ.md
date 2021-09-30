@@ -20,5 +20,8 @@ This happens if you are using [FileVault](https://support.apple.com/en-us/HT2048
 ## Unable to boot after configuring [FileVault](https://support.apple.com/en-us/HT204837)
 If you configure [FileVault](https://support.apple.com/en-us/HT204837) after setting up **Kryptonite**, it is possible for OpenCore to not boot. This is a known issue in the OCLP community: [#323](https://github.com/dortania/OpenCore-Legacy-Patcher/issues/323). To resolve, press `OPTION` key on boot and select your macOS boot volume manually to boot normally. Then follow the installation steps again to re-setup everything.
 
+## Internal (Mac) display stuck at boot logo but eGPU Display works fine
+You likely disabled your NVIDIA discrete GPU. If you have an iMac, you must re-enable it. For Mac laptops with iGPUs, please follow steps to disable dGPU appropriately in [Post-Install](https://github.com/mayankk2308/kryptonite/wiki/Post-Install) section.
+
 ## Boot picker seen when waking from deep sleep/hibernation
 This is a known issue with OpenCore: [#1722](https://github.com/acidanthera/bugtracker/issues/1722) which needs to be resolved on that end. If this happens, you can just let the boot picker time out or press `ENTER` to resume on your current volume.
