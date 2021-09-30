@@ -18,7 +18,15 @@ Make sure that you also have the following boot arguments configured in OpenCore
 ```
 
 ## Finding Logs
-There will be 2 sets of logs to deal with once you are using debug components.
+There will be 3 things to deal with once you are using debug components.
+
+### OpenCore Configuration
+Your OpenCore configuration should be on the created OpenCore/Kryptonite volume at:
+```shell
+/Volumes/<Your Bootloader Disk>/EFI/OC/config.plist
+```
+
+Make sure to provide `config.plist` when opening a new issue.
 
 ### OpenCore Logs
 These will be generated on your Kryptonite/OpenCore volume, right next to the EFI folder. The file names look like:
