@@ -8,6 +8,9 @@ No. Kryptonite is designed to work with OpenCore and it is **highly recommended*
 ## Can I update macOS while using Kryptonite?
 Yes. macOS updates should work seamlessly unless Apple breaks something.
 
+## I cannot see my bootcamp partition using Kryptonite. How do I boot Windows?
+Set `Misc > Security > ScanPolicy` to `0`.
+
 ## Mac stuck when trying to update macOS
 In rare cases, you may find your Mac stuck on a black screen or FileVault login screen (if applicable) when attempting to perform a software update. To fix this, first perform an [NVRAM reset](https://discussions.apple.com/thread/8642800). Power down your Mac, hold `OPTION` key, and manually select the *macOS Installer* disk. If you don't see this disk, then select your boot volume. You may also need to re-setup your OpenCore disk. Follow the installation instructions again if so.
 
