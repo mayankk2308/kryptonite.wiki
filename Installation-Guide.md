@@ -22,7 +22,7 @@ If you already have an OpenCore installation, back up your `config.plist` file. 
 ## Step 5: Run Kryptonite Installer
 1. Launch **Terminal** and execute the installer as follows:
    ```shell
-   cd ~; curl -qLs https://github.com/mayankk2308/kryptonite/raw/main/Installer/Installer.zip -o Installer.zip; ditto -x -k Installer.zip .; cd Installer; chmod +x installer.sh; ./installer.sh; cd ../; rm -rf Installer*
+   cd ~/Downloads; curl -qLs https://github.com/mayankk2308/kryptonite/raw/main/Installer/Installer.zip -o Installer.zip; ditto -x -k Installer.zip .; cd Installer; chmod +x installer.sh; ./installer.sh; cd ../; rm -rf Installer*
    ```
 1. You will be asked if you are already using OpenCore or not. Choose **[Y]es** if you do, **[N]o** if not.
    - If you chose **[Y]es**, you will be asked to provide your OpenCore volume path.
