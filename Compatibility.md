@@ -26,7 +26,7 @@ These GPUs have drivers in even the latest versions of macOS, but:
 - On **macOS 10.14.x or older**, these GPUs will function normally.
 
 #### Maxwell/Pascal (GTX 9xx/10xx) GPUs
-These GPUs require [NVIDIA Web Drivers](https://github.com/Benjamin-Dobell/nvidia-update) which are only supported on **macOS High Sierra** (10.13.4 to 10.13.6). On any new version
+These GPUs require [NVIDIA Web Drivers](https://github.com/Benjamin-Dobell/nvidia-update) which are only supported on **macOS High Sierra** (10.13.4 to 10.13.6). On any new version of macOS, these GPUs can’t be used.
 
 #### Turing/Ampere and other NVIDIA GPUs
 Not supported in any way on any version of macOS.
