@@ -22,6 +22,7 @@ There are various edge cases. Please read carefully.
 
 #### Kepler (GTX 7xx) GPUs
 These GPUs have drivers in even the latest versions of macOS, but:
+- On **macOS 12.x or later**, these GPUs are not supported.
 - On **macOS 10.15.x or later**, DisplayPort won't work on these GPUs. [Workarounds](https://github.com/mayankk2308/purge-wrangler/issues/48) are possible but not currently a part of Kryptonite.
 - On **macOS 10.14.x or older**, these GPUs will function normally.
 
