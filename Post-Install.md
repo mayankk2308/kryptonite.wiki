@@ -48,12 +48,6 @@ Rebooting should now enable iGPU in Bootcamp.
 
 ## SSDT Override for Bootcamp (Suggested in [#10](https://github.com/mayankk2308/kryptonite/issues/10))
 Not tested to work. I'd suggest DSDT for now.
-~1. Download compiled SSDT from [here](https://github.com/dortania/OpenCore-Legacy-Patcher/raw/d1f545e356ab011593ed62a683a7b610e222bceb/payloads/ACPI/SSDT-PCI.aml).
-1. Copy this `.aml` file into `EFI/OC/ACPI` directory.
-1. Edit `config.plist` to add the `.aml` file to `ACPI > Add`. See [ACPI section here](https://dortania.github.io/OpenCore-Install-Guide/config.plist/penryn.html) for an example of how it should look. Make sure the file name matches what you have in the previous step.
-1. In `config.plist` add the `BUF0 to BUF1` patch to `ACPI > Patch`. It should look like [this](https://egpu.io/wp-content/uploads/2021/09/SSDT-BUF0-Patch.png).
-
-Your SSDT override is ready.~
 
 ## DSDT Override for Bootcamp
 This can be helpful in eliminating `error 12` in Windows when allocating resources for eGPUs. SSDT overrides are a better and safer mechanism however, but the end result should be same.
