@@ -44,7 +44,7 @@ Note that disabling the discrete GPU has other consequences as well. For example
 ## Easy Error 12 Fix/Enable iGPU in Bootcamp
 Edit `config.plist` and set `Booter -> Quirks -> SignalAppleOS` to `true`.
 
-Rebooting should now enable iGPU in Bootcamp and MAY fix error 12 issues.
+Rebooting should now enable iGPU in Bootcamp and MAY fix error 12 issues. If not, you might need a DSDT override to fix error 12.
 
 ## SSDT Override for Bootcamp (Suggested in [#10](https://github.com/mayankk2308/kryptonite/issues/10))
 Not tested to work. I'd suggest DSDT for now.
