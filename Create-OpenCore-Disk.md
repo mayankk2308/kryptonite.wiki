@@ -24,4 +24,4 @@ To use **OpenCore**, we need to set up a volume that the system can detect as bo
 If you are unable to add a partition, you may need to format your external drive.
 
 ## Using EFI Partition
-Typically, OpenCore is installed on the EFI partition, but I prefer keeping everything stock and just having a separate disk for OpenCore created using the described procedures above. With EFI partition, [weird things](https://github.com/dortania/OpenCore-Legacy-Patcher/issues/270) can happen. If you want to use the EFI partition, you will need to manually configure everything.
+Typically, OpenCore is installed on the EFI partition, but I prefer keeping everything stock and just having a separate disk for OpenCore created using the described procedures above. With EFI partition, [weird things](https://github.com/dortania/OpenCore-Legacy-Patcher/issues/270) can happen. If you want to use the EFI partition, you can try these steps: https://egpu.io/forums/postid/99323/ and then input the EFI partition as the installation disk in the install script.
