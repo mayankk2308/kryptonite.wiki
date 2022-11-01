@@ -11,6 +11,8 @@ If you use workarounds such as [OpenCore Legacy Patcher](https://dortania.github
 
 Workarounds like [Big Sur Micropatcher](https://github.com/barrykn/big-sur-micropatcher) and [PurgeWrangler](https://github.com/mayankk2308/purge-wrangler) make direct modifications to system files and cannot be used in tandem with this solution.
 
+If using Ventura/macOS 13, for now, need this workaround: https://github.com/mayankk2308/kryptonite/issues/34
+
 ## Supported GPUs
 It is **highly recommended** to use certified compatible eGPUs with macOS. You can find the supported models at: https://support.apple.com/en-us/HT208544
 
