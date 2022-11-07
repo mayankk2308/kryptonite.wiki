@@ -11,7 +11,11 @@ If you use workarounds such as [OpenCore Legacy Patcher](https://dortania.github
 
 Workarounds like [Big Sur Micropatcher](https://github.com/barrykn/big-sur-micropatcher) and [PurgeWrangler](https://github.com/mayankk2308/purge-wrangler) make direct modifications to system files and cannot be used in tandem with this solution.
 
-If using Ventura/macOS 13, for now, need this workaround: https://github.com/mayankk2308/kryptonite/issues/34
+If using Ventura/macOS 13, you are most likely using OCLP. There are 2 important limitations:
+1. If running on a Mac with pre-Haswell CPU, Polaris or newer AMD drivers will not load for you, so no modern AMD GPUs can work. Example, 2013 Mac Pro. More details: https://github.com/dortania/OpenCore-Legacy-Patcher/issues/998#issuecomment-1166340370
+1. Need this workaround: https://github.com/mayankk2308/kryptonite/issues/34
+
+If you don’t want to deal with Ventura and it’s issues, just stay on Monterey.
 
 ## Supported GPUs
 It is **highly recommended** to use certified compatible eGPUs with macOS. You can find the supported models at: https://support.apple.com/en-us/HT208544
