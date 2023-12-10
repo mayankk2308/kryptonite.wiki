@@ -6,6 +6,8 @@ I will likely make no updates to Kryptonite going forward. Instead I have made t
 
 Please track the above issue for future updates.
 
+------------------------------------------
+
 Kryptonite enables external GPUs on Macs using Thunderbolt 1 and 2 without compromising on Mac security features such as **System Integrity Protection**, **FileVault**, and **Authenticated-Root**. Unlike [PurgeWrangler](https://github.com/mayankk2308/purge-wrangler), which requires these security features disabled and modifies kernel extensions on the root volume, **Kryptonite** injects patches via EFI and performs them in memory, when the offending kernel extensions load. This project supercedes the PurgeWrangler system.
 
 ## Basics
